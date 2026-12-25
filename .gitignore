@@ -1,0 +1,6 @@
+pip install mediapipe==0.10.14
+venv/
+venv_clean/
+__pycache__/
+*.pyc
+.env
