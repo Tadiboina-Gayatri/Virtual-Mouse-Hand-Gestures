@@ -69,3 +69,6 @@ Click **Stop** to stop the application.
 
 ## Author
 Tadiboina Gayatri
+## Project Screenshot
+
+![Virtual Mouse Control Panel](screenshots/control-panel.png)
