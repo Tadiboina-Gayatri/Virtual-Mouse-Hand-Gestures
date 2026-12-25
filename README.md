@@ -72,4 +72,4 @@ Tadiboina Gayatri
 
 ## Project Screenshot
 
-![Virtual Mouse Control Panel](./screenshots/control-panel.png)
+![Virtual Mouse Control Panel](screenshots/control-panel.png)
